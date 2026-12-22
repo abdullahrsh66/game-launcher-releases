@@ -1,16 +1,24 @@
-# Game Launcher
+# VIST
 
 One place to start every game on your Windows PC, whichever store it came from.
 
-This page is where you download Game Launcher. It also delivers the launcher's updates. The source code is kept in a separate private repository.
+This page is where you download VIST. It also delivers VIST's updates. The source code is kept in a separate private repository.
+
+VIST used to be called Game Launcher. Version 0.3.0 renamed it. If you had Game Launcher, the update replaces it with VIST and keeps your games, settings and sign-ins.
 
 ## What it does
 
-- Finds your installed games from Steam, Epic Games, GOG, Xbox / Microsoft Store, Ubisoft Connect, the EA app and Battle.net.
-- Finds games with no store in your games folders, such as `C:\Games`, and lets you add any other game by hand, including ones you made yourself.
-- Shows cover art, with search, favourites and recently played games.
+- Finds your games from Steam, Epic Games, GOG, Xbox / Microsoft Store, Ubisoft Connect, the EA app, Battle.net, Riot, Rockstar, Amazon Games and itch.io, plus games with no store in your games folders. A **Scan whole PC** button looks everywhere else.
+- Lets you add any other game by hand, including ones you made yourself.
+- Shows your library with cover art, filters and search. It can also show the games you own but haven't installed.
+- Home shows what you played recently, what to continue, free games this week and games that fit the time you have.
+- Each game has its own page with an overview, trophies and performance measuring.
+- Play time and trophy stats, a yearly recap, a wishlist with prices in Saudi riyals, price history and deal alerts.
+- Steam account switching, Epic sign-in and faster Epic downloads, save backups after each session, a tray icon, start with Windows and the Ctrl+Alt+A shortcut to show or hide it.
+- Optional rank tracking for VALORANT, Dota 2, Overwatch, Apex Legends and Marvel Rivals.
+- English and Arabic.
 
-It doesn't include any games, and it never asks for your store passwords. You sign in once in each store's own app, and Game Launcher opens your games from there.
+It doesn't include any games, and it never asks for your store passwords. You sign in once in each store's own app, and VIST opens your games from there. Epic sign-in happens on Epic's own page.
 
 ## Download and install
 
@@ -22,24 +30,55 @@ You need Windows 10 or 11.
 
 **Windows may show "Windows protected your PC".** That appears because the installer isn't signed with a paid Windows certificate yet. If you downloaded it from this page, click **More info**, then **Run anyway**. If you got it anywhere else, delete it and download it here.
 
+**Virus scan.** Each release links to a VirusTotal report for its exact installer, so you can see what dozens of virus scanners found. New apps sometimes get a false alarm from one or two of them; the report shows which ones.
+
 ## Updates
 
-Game Launcher checks this page for a new version when it starts. When there is one, it asks before installing it. Each update is signed, and the launcher refuses any update whose signature doesn't match.
+VIST checks this page for a new version when it starts. With **Install updates automatically** on, which is the default, it downloads the update in the background and installs it at a quiet moment. You can also press **Update now** in Settings. Each update is signed, and VIST refuses any update whose signature doesn't match.
 
 ## What it sends over the internet
 
-- To find missing cover art, it sends game names or Steam game numbers to Steam.
-- To look for updates, it contacts GitHub.
+Used by everyone, unless you turn it off:
 
-It has no accounts, ads or tracking of its own.
+| What for | What is sent, and where | Turn it off |
+| --- | --- | --- |
+| Cover art | Names or Steam app ids of games without a cover, to Steam | Settings > Download missing cover art |
+| How long games take | Game names, to HowLongToBeat | Settings > Look up how long games take to beat |
+| Games you own but haven't installed | Your Steam ID, to Steam, only when you show uninstalled games | Settings > Ask Steam for my full games list |
+| Names of those games, when the full list is off or private | Steam app ids, to Steam | Don't show uninstalled games |
+| Trophies | Your Steam ID and the ids of your games, to Steam; the ids of your Epic games, to Epic | Settings > Keep trophies up to date (they are still looked up when you open them or play) |
+| Game pages | The game's Steam app id, to Steam, for its description, pictures, trailers and news | Don't open a game's page |
+| Wishlists | The Steam IDs of the accounts signed in on this PC and any you add, to Steam | Settings > Use the Steam accounts signed in on this PC |
+| Prices | The ids of wishlisted games, to Steam and CheapShark | Settings > Check prices every 6 hours |
+| Currency rates for those prices | Nothing about you or your games; it reads open.er-api.com | |
+| Where games keep their saves, for save backups | Nothing about you or your games; it downloads a public list from GitHub | Settings > Back up saves after each play session |
+| Free games on Home | Nothing about you or your games; it reads Epic's and Steam's public lists | |
+| VIST updates | Nothing about you or your games; it reads GitHub's release list | Settings > Check for updates when the launcher starts |
+
+Only used if you set it up yourself:
+
+| What for | What is sent, and where |
+| --- | --- |
+| Epic sign-in | You sign in on Epic's own page. VIST gets a sign-in token, never your password, and uses it with Epic to list your games |
+| Fast Epic downloads | The Legendary tool is downloaded from GitHub and signs in to Epic with your account |
+| Performance measuring | The PresentMon tool is downloaded from GitHub; measurements stay on your PC |
+| Price history | Ids of wishlisted games and your own key, to IsThereAnyDeal |
+| Steam Web API key | Your key and Steam ID, to Steam |
+| VALORANT rank | Your Riot sign-in from the running Riot Client, to Riot only |
+| Other ranks | Your player name or id to the service for that game: OpenDota (Dota 2), OverFast (Overwatch), Apex Legends Status (Apex) and Marvel Rivals API, the last two with your own key |
+| Discord status | The name of the game you're playing, to the Discord app on your PC, which shows it to others |
+
+As with any website, those services also see your internet address.
+
+Your Epic sign-in and any keys you add are kept in Windows Credential Manager. The fast download tool keeps its own Epic sign-in in VIST's data folder. VIST's backups contain none of these.
 
 ## What the files in a release are
 
 | File | What it's for |
 | --- | --- |
 | `…-setup.exe` | The installer. This is the one to download. |
-| `…-setup.exe.sig` | The signature the launcher uses to check an update. |
-| `latest.json` | Tells installed launchers which version is newest. |
+| `…-setup.exe.sig` | The signature VIST uses to check an update. |
+| `latest.json` | Tells installed copies which version is newest. |
 
 ## Problems or ideas
 
