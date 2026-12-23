@@ -3,6 +3,7 @@
 One place to start every game on your Windows PC, whichever store it came from.
 
 [![Virus scan of the newest release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabdullahrsh66%2Fgame-launcher-releases%2Fmain%2Fscans%2Frelease.json)](https://github.com/abdullahrsh66/game-launcher-releases/releases/latest)
+[![Virus scan of the newest test build](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabdullahrsh66%2Fgame-launcher-releases%2Fmain%2Fscans%2Fbeta.json)](https://github.com/abdullahrsh66/game-launcher-releases/releases)
 
 This page is where you download VIST. It also delivers VIST's updates. The source code is kept in a separate private repository.
 
