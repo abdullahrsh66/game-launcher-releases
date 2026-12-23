@@ -2,6 +2,8 @@
 
 One place to start every game on your Windows PC, whichever store it came from.
 
+[![Virus scan of the newest release](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabdullahrsh66%2Fgame-launcher-releases%2Fmain%2Fscans%2Frelease.json)](https://github.com/abdullahrsh66/game-launcher-releases/releases/latest)
+
 This page is where you download VIST. It also delivers VIST's updates. The source code is kept in a separate private repository.
 
 VIST used to be called Game Launcher. Version 0.3.0 renamed it. If you had Game Launcher, the update replaces it with VIST and keeps your games, settings and sign-ins.
@@ -30,7 +32,7 @@ You need Windows 10 or 11.
 
 **Windows may show "Windows protected your PC".** That appears because the installer isn't signed with a paid Windows certificate yet. If you downloaded it from this page, click **More info**, then **Run anyway**. If you got it anywhere else, delete it and download it here.
 
-**Virus scan.** Each release links to a VirusTotal report for its exact installer, so you can see what dozens of virus scanners found. New apps sometimes get a false alarm from one or two of them; the report shows which ones.
+**Virus scan.** Each release, test builds included, is scanned by VirusTotal when it comes out. The badge at the top of the release shows how many scanners flagged it and links to the full report for that exact installer. New apps sometimes get a false alarm from one or two of them; the report shows which ones.
 
 ## Updates
 
